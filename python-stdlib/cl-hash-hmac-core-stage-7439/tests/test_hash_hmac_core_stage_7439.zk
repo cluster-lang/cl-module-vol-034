@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-7439: Test Suite
+import "../hsh_7439.zk"
+
+fn test_run():
+    res := hmac_step_7439(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 96707) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-7439!")

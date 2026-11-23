@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-8538: Test Suite
+import "../hsh_8538.zk"
+
+fn test_run():
+    res := hmac_step_8538(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 110994) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-8538!")

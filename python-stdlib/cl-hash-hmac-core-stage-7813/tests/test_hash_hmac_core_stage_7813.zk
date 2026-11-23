@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-7813: Test Suite
+import "../hsh_7813.zk"
+
+fn test_run():
+    res := hmac_step_7813(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 101569) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-7813!")

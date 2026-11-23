@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-8715: Test Suite
+import "../hsh_8715.zk"
+
+fn test_run():
+    res := hmac_step_8715(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 113295) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-8715!")

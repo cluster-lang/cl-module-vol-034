@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-8328: Test Suite
+import "../hsh_8328.zk"
+
+fn test_run():
+    res := hmac_step_8328(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 108264) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-8328!")

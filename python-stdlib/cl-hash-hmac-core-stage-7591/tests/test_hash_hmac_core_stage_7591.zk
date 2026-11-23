@@ -1,0 +1,10 @@
+// cl-hash-hmac-core-stage-7591: Test Suite
+import "../hsh_7591.zk"
+
+fn test_run():
+    res := hmac_step_7591(100, 50, 20)
+    if res != ((100 ^ 50) + 20 + 98683) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-hash-hmac-core-stage-7591!")
